@@ -1,1 +1,2515 @@
-{"id":"/index.html","path":"/index.html","sha":"05100d941cb0a96da4983df71cafe4e37bcfe60a","mime_type":"text/html","size":98161,"site_id":"2ab4d06b-06ad-4bf8-9c5f-a937d36cb748","deploy_id":"69b8710706c89546b7a3e58f"}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content Command Center | Real Estate Domination</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-primary: #06080F;
+  --bg-secondary: #0D1117;
+  --bg-card: #111820;
+  --bg-card-hover: #161E28;
+  --bg-input: #0A0F18;
+  --gold: #D4AF37;
+  --gold-dim: #A8882C;
+  --gold-glow: rgba(212,175,55,0.15);
+  --gold-glow-strong: rgba(212,175,55,0.3);
+  --accent-blue: #3B82F6;
+  --accent-green: #10B981;
+  --accent-red: #EF4444;
+  --accent-purple: #8B5CF6;
+  --accent-orange: #F59E0B;
+  --accent-pink: #EC4899;
+  --accent-cyan: #06B6D4;
+  --text-primary: #E8E6E1;
+  --text-secondary: #8B8D93;
+  --text-muted: #555962;
+  --border: #1E2530;
+  --border-gold: rgba(212,175,55,0.2);
+  --youtube-red: #FF0000;
+  --reddit-orange: #FF4500;
+  --tiktok-pink: #FE2C55;
+  --instagram-purple: #C13584;
+  --facebook-blue: #1877F2;
+  --linkedin-blue: #0A66C2;
+  --twitter-blue: #1DA1F2;
+  --gbp-green: #34A853;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--gold-dim); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, #0A1020 100%);
+  border-bottom: 1px solid var(--border-gold);
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(20px);
+}
+.header-left { display:flex; align-items:center; gap:16px; }
+.logo-icon {
+  width: 44px; height: 44px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-dim));
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 900;
+  font-family: 'Orbitron';
+  color: var(--bg-primary);
+  box-shadow: 0 0 20px var(--gold-glow);
+}
+.header-title {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  background: linear-gradient(135deg, var(--gold), #F5DEB3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.header-subtitle {
+  font-family: 'Rajdhani';
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+.header-right { display:flex; align-items:center; gap:20px; }
+.live-clock {
+  font-family: 'JetBrains Mono';
+  font-size: 14px;
+  color: var(--gold);
+  letter-spacing: 1px;
+}
+.header-btn {
+  background: transparent;
+  border: 1px solid var(--border-gold);
+  color: var(--gold);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-family: 'Rajdhani';
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: all 0.3s;
+}
+.header-btn:hover {
+  background: var(--gold-glow);
+  border-color: var(--gold);
+  box-shadow: 0 0 15px var(--gold-glow);
+}
+
+/* Navigation Tabs */
+.nav-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 12px 32px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  overflow-x: auto;
+}
+.nav-tab {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-family: 'Rajdhani';
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+  color: var(--text-secondary);
+  background: transparent;
+  border: 1px solid transparent;
+}
+.nav-tab:hover { color: var(--text-primary); background: var(--bg-card); }
+.nav-tab.active {
+  color: var(--gold);
+  background: var(--gold-glow);
+  border-color: var(--border-gold);
+}
+.nav-tab .tab-icon { margin-right: 6px; }
+
+/* Main Content */
+.main { padding: 24px 32px; }
+.panel { display: none; }
+.panel.active { display: block; }
+
+/* Cards */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  transition: all 0.3s;
+}
+.card:hover { border-color: var(--border-gold); }
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.card-title {
+  font-family: 'Syne';
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.card-badge {
+  font-family: 'JetBrains Mono';
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--gold-glow);
+  color: var(--gold);
+  border: 1px solid var(--border-gold);
+}
+
+/* Grid Layouts */
+.grid-2 { display:grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.grid-3 { display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+.grid-4 { display:grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+/* Stat Cards */
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s;
+}
+.stat-card:hover { border-color: var(--border-gold); transform: translateY(-2px); }
+.stat-number {
+  font-family: 'Orbitron';
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+.stat-label {
+  font-family: 'Rajdhani';
+  font-size: 12px;
+  color: var(--text-secondary);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Trend Items */
+.trend-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-input);
+  margin-bottom: 10px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.trend-item:hover {
+  border-color: var(--border-gold);
+  background: var(--bg-card-hover);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.trend-rank {
+  font-family: 'Orbitron';
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--gold-dim);
+  min-width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.trend-content { flex:1; }
+.trend-title {
+  font-family: 'Syne';
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  line-height: 1.4;
+}
+.trend-title a {
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.trend-title a:hover { color: var(--gold); }
+.trend-meta {
+  display: flex;
+  gap: 16px;
+  font-family: 'JetBrains Mono';
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+.trend-meta span { display:flex; align-items:center; gap:4px; }
+.trend-source {
+  font-family: 'Rajdhani';
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+.source-youtube { background: rgba(255,0,0,0.15); color: var(--youtube-red); }
+.source-reddit { background: rgba(255,69,0,0.15); color: var(--reddit-orange); }
+.source-tiktok { background: rgba(254,44,85,0.15); color: var(--tiktok-pink); }
+.trend-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-end;
+  justify-content: center;
+}
+.trend-action-btn {
+  font-family: 'Rajdhani';
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.5px;
+}
+.trend-action-btn:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: var(--gold-glow);
+}
+.trend-action-btn.saved {
+  border-color: var(--accent-green);
+  color: var(--accent-green);
+  background: rgba(16,185,129,0.1);
+}
+
+/* Forms & Inputs */
+input, textarea, select {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  font-family: 'Inter';
+  font-size: 14px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  width: 100%;
+  transition: all 0.3s;
+  outline: none;
+}
+input:focus, textarea:focus, select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold-glow);
+}
+textarea { resize: vertical; min-height: 80px; }
+label {
+  font-family: 'Rajdhani';
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 6px;
+}
+.form-group { margin-bottom: 16px; }
+
+/* Buttons */
+.btn {
+  font-family: 'Rajdhani';
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: none;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold), var(--gold-dim));
+  color: var(--bg-primary);
+  box-shadow: 0 4px 15px var(--gold-glow);
+}
+.btn-gold:hover {
+  box-shadow: 0 6px 25px var(--gold-glow-strong);
+  transform: translateY(-1px);
+}
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--border-gold);
+  color: var(--gold);
+}
+.btn-outline:hover {
+  background: var(--gold-glow);
+  box-shadow: 0 0 15px var(--gold-glow);
+}
+.btn-danger {
+  background: rgba(239,68,68,0.15);
+  border: 1px solid rgba(239,68,68,0.3);
+  color: var(--accent-red);
+}
+.btn-sm { padding: 8px 16px; font-size: 12px; }
+
+/* Calendar */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: 80px repeat(7, 1fr);
+  gap: 2px;
+  margin-top: 16px;
+}
+.cal-header {
+  font-family: 'Rajdhani';
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gold);
+  text-align: center;
+  padding: 10px 4px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: var(--bg-input);
+  border-radius: 6px;
+}
+.cal-time {
+  font-family: 'JetBrains Mono';
+  font-size: 11px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+.cal-slot {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  min-height: 70px;
+  padding: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+}
+.cal-slot:hover { border-color: var(--border-gold); background: var(--bg-card); }
+.cal-slot.today { border-color: var(--gold-dim); }
+.cal-event {
+  font-family: 'Rajdhani';
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 3px;
+  cursor: pointer;
+  line-height: 1.3;
+  border-left: 3px solid;
+}
+.cal-event.status-planned { background: rgba(59,130,246,0.15); border-color: var(--accent-blue); color: var(--accent-blue); }
+.cal-event.status-filmed { background: rgba(245,158,11,0.15); border-color: var(--accent-orange); color: var(--accent-orange); }
+.cal-event.status-edited { background: rgba(139,92,246,0.15); border-color: var(--accent-purple); color: var(--accent-purple); }
+.cal-event.status-posted { background: rgba(16,185,129,0.15); border-color: var(--accent-green); color: var(--accent-green); }
+
+/* Platform Outputs */
+.platform-output {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+.platform-output-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.platform-icon {
+  width: 28px; height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+.platform-name {
+  font-family: 'Syne';
+  font-size: 14px;
+  font-weight: 700;
+}
+.platform-copy-btn {
+  margin-left: auto;
+  font-family: 'Rajdhani';
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.5px;
+}
+.platform-copy-btn:hover { border-color: var(--gold); color: var(--gold); }
+.platform-copy-btn.copied { border-color: var(--accent-green); color: var(--accent-green); }
+.output-field {
+  margin-bottom: 10px;
+}
+.output-label {
+  font-family: 'JetBrains Mono';
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.output-text {
+  font-size: 13px;
+  color: var(--text-primary);
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.output-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.output-tag {
+  font-family: 'JetBrains Mono';
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--gold-glow);
+  color: var(--gold);
+  border: 1px solid var(--border-gold);
+}
+
+/* Modals */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+  z-index: 200;
+  align-items: center;
+  justify-content: center;
+}
+.modal-overlay.active { display: flex; }
+.modal {
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 40px var(--gold-glow);
+}
+.modal-title {
+  font-family: 'Orbitron';
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Idea Bank */
+.idea-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-input);
+  margin-bottom: 8px;
+  transition: all 0.3s;
+}
+.idea-item:hover { border-color: var(--border-gold); }
+.idea-status {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.idea-status.fresh { background: var(--accent-blue); }
+.idea-status.scheduled { background: var(--accent-orange); }
+.idea-status.done { background: var(--accent-green); }
+.idea-text {
+  flex: 1;
+  font-size: 13px;
+}
+.idea-date {
+  font-family: 'JetBrains Mono';
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+/* Settings */
+.settings-section {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+.settings-section:last-child { border-bottom: none; }
+.settings-title {
+  font-family: 'Syne';
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Loading States */
+.loading-spinner {
+  display: inline-block;
+  width: 20px; height: 20px;
+  border: 2px solid var(--border);
+  border-top-color: var(--gold);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.loading-pulse {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-muted);
+}
+.empty-state-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+  opacity: 0.3;
+}
+.empty-state-text {
+  font-family: 'Rajdhani';
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* Toast Notifications */
+.toast-container {
+  position: fixed;
+  top: 80px;
+  right: 24px;
+  z-index: 300;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.toast {
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-family: 'Rajdhani';
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  animation: slideIn 0.3s ease-out;
+  letter-spacing: 0.5px;
+}
+@keyframes slideIn {
+  from { transform: translateX(100px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+/* Subreddit pills */
+.subreddit-pills { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:16px; }
+.subreddit-pill {
+  font-family: 'JetBrains Mono';
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--bg-input);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.subreddit-pill.active {
+  border-color: var(--reddit-orange);
+  background: rgba(255,69,0,0.1);
+  color: var(--reddit-orange);
+}
+.subreddit-pill:hover { border-color: var(--text-secondary); }
+
+/* Script/Hook section */
+.hook-card {
+  background: linear-gradient(135deg, rgba(212,175,55,0.05), rgba(212,175,55,0.02));
+  border: 1px solid var(--border-gold);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+.hook-type {
+  font-family: 'Orbitron';
+  font-size: 10px;
+  color: var(--gold);
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+.hook-text {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--text-primary);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .header { padding: 12px 16px; }
+  .main { padding: 16px; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .calendar-grid { grid-template-columns: 60px repeat(7, 1fr); font-size: 11px; }
+  .nav-tabs { padding: 8px 16px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-left">
+    <div class="logo-icon">C3</div>
+    <div>
+      <div class="header-title">CONTENT COMMAND CENTER</div>
+      <div class="header-subtitle">Real Estate Domination Engine</div>
+    </div>
+  </div>
+  <div class="header-right">
+    <div class="live-clock" id="liveClock">--:--:-- --</div>
+    <button class="header-btn" onclick="exportAllData()">EXPORT DATA</button>
+    <button class="header-btn" onclick="openSettings()">SETTINGS</button>
+  </div>
+</div>
+
+<!-- NAV TABS -->
+<div class="nav-tabs">
+  <div class="nav-tab active" onclick="switchPanel('dashboard')"><span class="tab-icon">◆</span> Dashboard</div>
+  <div class="nav-tab" onclick="switchPanel('trends')"><span class="tab-icon">▲</span> Trend Scanner</div>
+  <div class="nav-tab" onclick="switchPanel('generator')"><span class="tab-icon">⚡</span> Content Generator</div>
+  <div class="nav-tab" onclick="switchPanel('calendar')"><span class="tab-icon">▣</span> Calendar</div>
+  <div class="nav-tab" onclick="switchPanel('ideabank')"><span class="tab-icon">◎</span> Idea Bank</div>
+  <div class="nav-tab" onclick="switchPanel('csv')"><span class="tab-icon">↓</span> GHL Export</div>
+  <div class="nav-tab" onclick="switchPanel('xpost')"><span class="tab-icon">✕</span> X Composer</div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <!-- ═══════════════════════════════════════ DASHBOARD ═══════════════════════════════════════ -->
+  <div class="panel active" id="panel-dashboard">
+    <!-- Stats -->
+    <div class="grid-4" style="margin-bottom:24px;">
+      <div class="stat-card">
+        <div class="stat-number" id="stat-ideas">0</div>
+        <div class="stat-label">Ideas Banked</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="stat-scheduled">0</div>
+        <div class="stat-label">Scheduled</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="stat-posted">0</div>
+        <div class="stat-label">Posted This Week</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="stat-streak">0</div>
+        <div class="stat-label">Day Streak</div>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Next Up -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Next Content Drops</div>
+          <div class="card-badge">UPCOMING</div>
+        </div>
+        <div id="next-drops">
+          <div class="empty-state">
+            <div class="empty-state-icon">◇</div>
+            <div class="empty-state-text">No content scheduled. Hit the Calendar tab to plan.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">Quick Actions</div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <button class="btn btn-gold" onclick="switchPanel('trends')" style="width:100%;">SCAN TRENDING CONTENT</button>
+          <button class="btn btn-outline" onclick="switchPanel('generator')" style="width:100%;">GENERATE POST METADATA</button>
+          <button class="btn btn-outline" onclick="switchPanel('calendar')" style="width:100%;">OPEN CONTENT CALENDAR</button>
+          <button class="btn btn-outline" onclick="switchPanel('csv')" style="width:100%;">EXPORT GHL CSV</button>
+          <button class="btn btn-outline" onclick="quickAddIdea()" style="width:100%;">QUICK ADD IDEA</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trending Preview -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Hot Right Now in Real Estate</div>
+        <div class="card-badge loading-pulse" id="trend-status">SCANNING</div>
+      </div>
+      <div id="dashboard-trends">
+        <div class="empty-state">
+          <div class="loading-spinner"></div>
+          <div class="empty-state-text" style="margin-top:12px;">Pulling trending content...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ TREND SCANNER ═══════════════════════════════════════ -->
+  <div class="panel" id="panel-trends">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Trend Scanner</div>
+        <div style="display:flex;gap:8px;">
+          <button class="btn btn-sm btn-outline" onclick="scanReddit()" id="btn-scan-reddit">SCAN REDDIT</button>
+          <button class="btn btn-sm btn-outline" onclick="scanYouTube()" id="btn-scan-youtube">SCAN YOUTUBE</button>
+          <button class="btn btn-sm btn-gold" onclick="scanAll()">SCAN ALL</button>
+        </div>
+      </div>
+
+      <!-- Reddit Subreddit Selection -->
+      <div class="subreddit-pills" id="subreddit-pills">
+        <div class="subreddit-pill active" data-sub="realestate">r/realestate</div>
+        <div class="subreddit-pill active" data-sub="RealEstatePhotography">r/RealEstatePhotography</div>
+        <div class="subreddit-pill active" data-sub="realtors">r/realtors</div>
+        <div class="subreddit-pill" data-sub="FirstTimeHomeBuyer">r/FirstTimeHomeBuyer</div>
+        <div class="subreddit-pill" data-sub="RealEstateAdvice">r/RealEstateAdvice</div>
+        <div class="subreddit-pill" data-sub="commercialrealestate">r/commercialrealestate</div>
+        <div class="subreddit-pill" data-sub="realestateinvesting">r/realestateinvesting</div>
+        <div class="subreddit-pill" data-sub="homebuying">r/homebuying</div>
+      </div>
+
+      <!-- YouTube Search -->
+      <div class="form-group" style="margin-bottom:16px;">
+        <label>YouTube Search Keywords</label>
+        <div style="display:flex;gap:8px;">
+          <input type="text" id="yt-keywords" value="real estate tips 2026, how to sell your home, real estate market, home buying tips" placeholder="Keywords to search...">
+          <button class="btn btn-sm btn-outline" onclick="scanYouTube()" style="white-space:nowrap;">SEARCH</button>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div id="trend-results">
+        <div class="empty-state">
+          <div class="empty-state-icon">▲</div>
+          <div class="empty-state-text">Hit SCAN ALL to pull trending real estate content</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ CONTENT GENERATOR ═══════════════════════════════════════ -->
+  <div class="panel" id="panel-generator">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Content Metadata Generator</div>
+        <div class="card-badge">SEO / AEO / AIEO / GEO</div>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:20px;">
+        <div class="form-group">
+          <label>Video Topic / Title</label>
+          <input type="text" id="gen-topic" placeholder="e.g., 5 Mistakes First-Time Home Buyers Make in 2026">
+        </div>
+        <div class="form-group">
+          <label>Content Type</label>
+          <select id="gen-type">
+            <option value="tips">Tips / How-To</option>
+            <option value="market">Market Update</option>
+            <option value="myth">Myth Busting</option>
+            <option value="story">Story / Experience</option>
+            <option value="qa">Q&A / FAQ</option>
+            <option value="review">Review / Walk-Through</option>
+            <option value="news">Breaking News</option>
+            <option value="controversial">Hot Take / Controversial</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-bottom:20px;">
+        <div class="form-group">
+          <label>Target Audience</label>
+          <select id="gen-audience">
+            <option value="buyers">Home Buyers</option>
+            <option value="sellers">Home Sellers</option>
+            <option value="investors">Investors</option>
+            <option value="agents">Other Agents</option>
+            <option value="firsttime">First-Time Buyers</option>
+            <option value="luxury">Luxury Market</option>
+            <option value="general">General Public</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Your Location/Market</label>
+          <input type="text" id="gen-location" placeholder="e.g., Los Angeles, CA">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Key Points / Talking Points (optional)</label>
+        <textarea id="gen-points" placeholder="Bullet points you want to cover in the video..."></textarea>
+      </div>
+
+      <button class="btn btn-gold" onclick="generateMetadata()" style="width:100%;margin-bottom:24px;">GENERATE OPTIMIZED METADATA FOR ALL PLATFORMS</button>
+
+      <div id="gen-output"></div>
+    </div>
+
+    <!-- Script & Hook Generator -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Opening Hook Generator</div>
+        <div class="card-badge">ONE-TAKE READY</div>
+      </div>
+      <p style="font-size:13px;color:var(--text-secondary);margin-bottom:16px;">Generated hooks designed for your one-take iPhone style. Memorize the first line, then flow naturally.</p>
+      <div id="hooks-output">
+        <div class="empty-state">
+          <div class="empty-state-text">Generate metadata above to get custom opening hooks</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ CALENDAR ═══════════════════════════════════════ -->
+  <div class="panel" id="panel-calendar">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Content Calendar</div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button class="btn btn-sm btn-outline" onclick="calendarPrev()">◄ PREV</button>
+          <span id="cal-week-label" style="font-family:'JetBrains Mono';font-size:13px;color:var(--text-secondary);min-width:200px;text-align:center;"></span>
+          <button class="btn btn-sm btn-outline" onclick="calendarNext()">NEXT ►</button>
+        </div>
+      </div>
+
+      <!-- Legend -->
+      <div style="display:flex;gap:16px;margin-bottom:16px;flex-wrap:wrap;">
+        <div style="display:flex;align-items:center;gap:6px;">
+          <div style="width:12px;height:12px;border-radius:3px;background:var(--accent-blue);"></div>
+          <span style="font-family:'Rajdhani';font-size:12px;color:var(--text-secondary);">PLANNED</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <div style="width:12px;height:12px;border-radius:3px;background:var(--accent-orange);"></div>
+          <span style="font-family:'Rajdhani';font-size:12px;color:var(--text-secondary);">FILMED</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <div style="width:12px;height:12px;border-radius:3px;background:var(--accent-purple);"></div>
+          <span style="font-family:'Rajdhani';font-size:12px;color:var(--text-secondary);">EDITED</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;">
+          <div style="width:12px;height:12px;border-radius:3px;background:var(--accent-green);"></div>
+          <span style="font-family:'Rajdhani';font-size:12px;color:var(--text-secondary);">POSTED</span>
+        </div>
+      </div>
+
+      <div class="calendar-grid" id="calendar-grid"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ IDEA BANK ═══════════════════════════════════════ -->
+  <div class="panel" id="panel-ideabank">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Idea Bank</div>
+        <button class="btn btn-sm btn-gold" onclick="addIdea()">+ ADD IDEA</button>
+      </div>
+
+      <div style="display:flex;gap:8px;margin-bottom:16px;">
+        <input type="text" id="idea-search" placeholder="Search ideas..." oninput="renderIdeas()">
+        <select id="idea-filter" onchange="renderIdeas()" style="max-width:160px;">
+          <option value="all">All Status</option>
+          <option value="fresh">Fresh</option>
+          <option value="scheduled">Scheduled</option>
+          <option value="done">Done</option>
+        </select>
+      </div>
+
+      <div id="ideas-list"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ GHL CSV EXPORT ═══════════════════════════════════════ -->
+  <div class="panel" id="panel-csv">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">GoHighLevel CSV Export</div>
+        <div class="card-badge">BULK UPLOAD READY</div>
+      </div>
+      <p style="font-size:13px;color:var(--text-secondary);margin-bottom:20px;">
+        Generate a CSV file compatible with GoHighLevel's Social Planner Advanced CSV bulk upload.
+        This pulls from your content calendar — schedule content first, then export.
+      </p>
+
+      <div class="grid-2" style="margin-bottom:20px;">
+        <div class="form-group">
+          <label>Export Range</label>
+          <select id="csv-range">
+            <option value="week">This Week</option>
+            <option value="next-week">Next Week</option>
+            <option value="2weeks">Next 2 Weeks</option>
+            <option value="month">Next 30 Days</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Platforms to Include</label>
+          <select id="csv-platforms" multiple style="min-height:100px;">
+            <option value="facebook" selected>Facebook</option>
+            <option value="instagram" selected>Instagram</option>
+            <option value="youtube" selected>YouTube</option>
+            <option value="tiktok" selected>TikTok</option>
+            <option value="linkedin" selected>LinkedIn</option>
+            <option value="gbp" selected>Google Business Profile</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Default Post Type per Platform</label>
+        <div class="grid-3">
+          <div>
+            <label style="font-size:10px;">Instagram</label>
+            <select id="csv-ig-type"><option value="Reel">Reel</option><option value="Post">Post</option><option value="Story">Story</option></select>
+          </div>
+          <div>
+            <label style="font-size:10px;">Facebook</label>
+            <select id="csv-fb-type"><option value="Post">Post</option><option value="Reel">Reel</option><option value="Story">Story</option></select>
+          </div>
+          <div>
+            <label style="font-size:10px;">YouTube</label>
+            <select id="csv-yt-type"><option value="Video">Video</option><option value="Shorts">Shorts</option></select>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn btn-gold" onclick="generateCSV()" style="width:100%;margin-bottom:20px;">GENERATE GHL CSV</button>
+
+      <div id="csv-preview" style="display:none;">
+        <div class="card-header">
+          <div class="card-title">CSV Preview</div>
+          <button class="btn btn-sm btn-gold" onclick="downloadCSV()">DOWNLOAD CSV</button>
+        </div>
+        <div style="overflow-x:auto;">
+          <pre id="csv-content" style="font-family:'JetBrains Mono';font-size:11px;color:var(--text-secondary);white-space:pre;padding:16px;background:var(--bg-input);border-radius:8px;border:1px solid var(--border);"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ X COMPOSER ═══════════════════════════════════════ -->
+  <div class="panel" id="panel-xpost">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">X / Twitter Composer</div>
+        <div class="card-badge">GHL WORKAROUND</div>
+      </div>
+      <p style="font-size:13px;color:var(--text-secondary);margin-bottom:20px;">
+        GoHighLevel dropped X/Twitter support in Dec 2024. Use this to draft your X posts with optimized metadata, then copy-paste or use a separate tool to post.
+      </p>
+
+      <div class="form-group">
+        <label>Post Text <span id="x-char-count" style="color:var(--gold);float:right;">0 / 280</span></label>
+        <textarea id="x-post-text" maxlength="280" oninput="updateXCharCount()" placeholder="Your tweet..." style="min-height:100px;"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Thread (optional additional tweets)</label>
+        <div id="x-thread-items"></div>
+        <button class="btn btn-sm btn-outline" onclick="addThreadItem()" style="margin-top:8px;">+ ADD TWEET TO THREAD</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Hashtags</label>
+          <input type="text" id="x-hashtags" placeholder="#realestate #homebuying #realtor">
+        </div>
+        <div class="form-group">
+          <label>Schedule (optional)</label>
+          <input type="datetime-local" id="x-schedule">
+        </div>
+      </div>
+
+      <div style="display:flex;gap:8px;">
+        <button class="btn btn-gold" onclick="copyXPost()">COPY TO CLIPBOARD</button>
+        <button class="btn btn-outline" onclick="saveXDraft()">SAVE DRAFT</button>
+      </div>
+
+      <div style="margin-top:20px;">
+        <div class="card-title" style="margin-bottom:12px;">Saved Drafts</div>
+        <div id="x-drafts"></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- MODALS -->
+<div class="modal-overlay" id="modal-settings">
+  <div class="modal">
+    <div class="modal-title">SETTINGS</div>
+    <div class="settings-section">
+      <div class="settings-title">YouTube Data API Key</div>
+      <p style="font-size:12px;color:var(--text-secondary);margin-bottom:8px;">Get a free key from Google Cloud Console → APIs → YouTube Data API v3</p>
+      <input type="text" id="setting-yt-key" placeholder="AIza...">
+    </div>
+    <div class="settings-section">
+      <div class="settings-title">Your Brand Info</div>
+      <div class="form-group">
+        <label>Your Name / Brand</label>
+        <input type="text" id="setting-brand" placeholder="Connor MacIvor | With Heart Real Estate">
+      </div>
+      <div class="form-group">
+        <label>Your Market / Location</label>
+        <input type="text" id="setting-location" placeholder="Santa Clarita Valley, CA">
+      </div>
+      <div class="form-group">
+        <label>Your Niche Focus</label>
+        <input type="text" id="setting-niche" placeholder="Residential real estate, first-time buyers, home sellers">
+      </div>
+      <div class="form-group">
+        <label>Your Website</label>
+        <input type="text" id="setting-website" placeholder="https://yoursite.com">
+      </div>
+      <div class="form-group">
+        <label>Your Specialty / Differentiator</label>
+        <input type="text" id="setting-specialty" placeholder="e.g., Sellers Only Agent — SellersOnlyAgent.com">
+        <p style="font-size:10px;color:var(--text-muted);margin-top:4px;">Woven naturally into content where it fits — never forced.</p>
+      </div>
+    </div>
+    <div class="settings-section">
+      <div class="settings-title">Content Schedule</div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Morning Post Time</label>
+          <input type="time" id="setting-am-time" value="06:00">
+        </div>
+        <div class="form-group">
+          <label>Afternoon Post Time</label>
+          <input type="time" id="setting-pm-time" value="16:00">
+        </div>
+      </div>
+    </div>
+    <div style="display:flex;gap:8px;margin-top:20px;">
+      <button class="btn btn-gold" onclick="saveSettings()">SAVE SETTINGS</button>
+      <button class="btn btn-outline" onclick="closeSettings()">CANCEL</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-calendar-event">
+  <div class="modal">
+    <div class="modal-title">SCHEDULE CONTENT</div>
+    <div class="form-group">
+      <label>Content Title</label>
+      <input type="text" id="cal-event-title" placeholder="Video topic...">
+    </div>
+    <div class="grid-2">
+      <div class="form-group">
+        <label>Date</label>
+        <input type="date" id="cal-event-date">
+      </div>
+      <div class="form-group">
+        <label>Time Slot</label>
+        <select id="cal-event-slot">
+          <option value="am">6:00 AM (Morning)</option>
+          <option value="pm">4:00 PM (Afternoon)</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Status</label>
+      <select id="cal-event-status">
+        <option value="planned">Planned</option>
+        <option value="filmed">Filmed</option>
+        <option value="edited">Edited</option>
+        <option value="posted">Posted</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Platforms</label>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;" id="cal-event-platforms">
+        <label style="display:flex;align-items:center;gap:4px;text-transform:none;letter-spacing:0;cursor:pointer;">
+          <input type="checkbox" value="youtube" checked> YouTube
+        </label>
+        <label style="display:flex;align-items:center;gap:4px;text-transform:none;letter-spacing:0;cursor:pointer;">
+          <input type="checkbox" value="instagram" checked> Instagram
+        </label>
+        <label style="display:flex;align-items:center;gap:4px;text-transform:none;letter-spacing:0;cursor:pointer;">
+          <input type="checkbox" value="facebook" checked> Facebook
+        </label>
+        <label style="display:flex;align-items:center;gap:4px;text-transform:none;letter-spacing:0;cursor:pointer;">
+          <input type="checkbox" value="tiktok" checked> TikTok
+        </label>
+        <label style="display:flex;align-items:center;gap:4px;text-transform:none;letter-spacing:0;cursor:pointer;">
+          <input type="checkbox" value="linkedin"> LinkedIn
+        </label>
+        <label style="display:flex;align-items:center;gap:4px;text-transform:none;letter-spacing:0;cursor:pointer;">
+          <input type="checkbox" value="gbp"> Google Business
+        </label>
+        <label style="display:flex;align-items:center;gap:4px;text-transform:none;letter-spacing:0;cursor:pointer;">
+          <input type="checkbox" value="x"> X / Twitter
+        </label>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Notes</label>
+      <textarea id="cal-event-notes" placeholder="Talking points, inspiration link, etc."></textarea>
+    </div>
+    <div style="display:flex;gap:8px;margin-top:20px;">
+      <button class="btn btn-gold" onclick="saveCalendarEvent()">SAVE</button>
+      <button class="btn btn-outline" onclick="closeCalendarModal()">CANCEL</button>
+      <button class="btn btn-danger btn-sm" onclick="deleteCalendarEvent()" id="btn-delete-event" style="display:none;margin-left:auto;">DELETE</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Container -->
+<div class="toast-container" id="toast-container"></div>
+
+<script>
+// ═══════════════════════════════════════════════════════════════
+// STATE MANAGEMENT
+// ═══════════════════════════════════════════════════════════════
+const STATE_KEY = 'contentCommandCenter';
+let state = loadState();
+
+function defaultState() {
+  return {
+    settings: {
+      ytApiKey: '',
+      brand: '',
+      location: '',
+      niche: '',
+      website: '',
+      specialty: '',
+      amTime: '06:00',
+      pmTime: '16:00'
+    },
+    ideas: [],
+    calendarEvents: [],
+    xDrafts: [],
+    savedTrends: [],
+    stats: {
+      streak: 0,
+      lastPostDate: null
+    }
+  };
+}
+
+function loadState() {
+  try {
+    const saved = localStorage.getItem(STATE_KEY);
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      return { ...defaultState(), ...parsed };
+    }
+  } catch(e) { console.error('State load error:', e); }
+  return defaultState();
+}
+
+function saveState() {
+  localStorage.setItem(STATE_KEY, JSON.stringify(state));
+}
+
+// ═══════════════════════════════════════════════════════════════
+// CLOCK
+// ═══════════════════════════════════════════════════════════════
+function updateClock() {
+  const now = new Date();
+  const h = now.getHours();
+  const m = String(now.getMinutes()).padStart(2, '0');
+  const s = String(now.getSeconds()).padStart(2, '0');
+  const ampm = h >= 12 ? 'PM' : 'AM';
+  const h12 = h % 12 || 12;
+  document.getElementById('liveClock').textContent = `${h12}:${m}:${s} ${ampm}`;
+}
+setInterval(updateClock, 1000);
+updateClock();
+
+// ═══════════════════════════════════════════════════════════════
+// NAVIGATION
+// ═══════════════════════════════════════════════════════════════
+function switchPanel(name) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('panel-' + name).classList.add('active');
+  const tabs = document.querySelectorAll('.nav-tab');
+  const tabMap = ['dashboard','trends','generator','calendar','ideabank','csv','xpost'];
+  const idx = tabMap.indexOf(name);
+  if (idx >= 0) tabs[idx].classList.add('active');
+  if (name === 'calendar') renderCalendar();
+  if (name === 'ideabank') renderIdeas();
+  if (name === 'xpost') renderXDrafts();
+  if (name === 'dashboard') refreshDashboard();
+}
+
+// ═══════════════════════════════════════════════════════════════
+// TOAST NOTIFICATIONS
+// ═══════════════════════════════════════════════════════════════
+function toast(message) {
+  const container = document.getElementById('toast-container');
+  const t = document.createElement('div');
+  t.className = 'toast';
+  t.textContent = message;
+  container.appendChild(t);
+  setTimeout(() => { t.style.opacity = '0'; t.style.transform = 'translateX(50px)'; setTimeout(() => t.remove(), 300); }, 3000);
+}
+
+// ═══════════════════════════════════════════════════════════════
+// SETTINGS
+// ═══════════════════════════════════════════════════════════════
+function openSettings() {
+  document.getElementById('setting-yt-key').value = state.settings.ytApiKey || '';
+  document.getElementById('setting-brand').value = state.settings.brand || '';
+  document.getElementById('setting-location').value = state.settings.location || '';
+  document.getElementById('setting-niche').value = state.settings.niche || '';
+  document.getElementById('setting-website').value = state.settings.website || '';
+  document.getElementById('setting-specialty').value = state.settings.specialty || '';
+  document.getElementById('setting-am-time').value = state.settings.amTime || '06:00';
+  document.getElementById('setting-pm-time').value = state.settings.pmTime || '16:00';
+  document.getElementById('modal-settings').classList.add('active');
+}
+
+function closeSettings() {
+  document.getElementById('modal-settings').classList.remove('active');
+}
+
+function saveSettings() {
+  state.settings.ytApiKey = document.getElementById('setting-yt-key').value.trim();
+  state.settings.brand = document.getElementById('setting-brand').value.trim();
+  state.settings.location = document.getElementById('setting-location').value.trim();
+  state.settings.niche = document.getElementById('setting-niche').value.trim();
+  state.settings.website = document.getElementById('setting-website').value.trim();
+  state.settings.specialty = document.getElementById('setting-specialty').value.trim();
+  state.settings.amTime = document.getElementById('setting-am-time').value;
+  state.settings.pmTime = document.getElementById('setting-pm-time').value;
+  saveState();
+  closeSettings();
+  toast('Settings saved');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// TREND SCANNER
+// ═══════════════════════════════════════════════════════════════
+let trendResults = [];
+
+function getActiveSubreddits() {
+  return Array.from(document.querySelectorAll('.subreddit-pill.active')).map(p => p.dataset.sub);
+}
+
+// Toggle subreddit pills
+document.querySelectorAll('.subreddit-pill').forEach(pill => {
+  pill.addEventListener('click', () => pill.classList.toggle('active'));
+});
+
+async function scanReddit() {
+  const subs = getActiveSubreddits();
+  if (!subs.length) { toast('Select at least one subreddit'); return; }
+  document.getElementById('btn-scan-reddit').innerHTML = '<span class="loading-spinner" style="width:14px;height:14px;border-width:2px;"></span>';
+
+  const results = [];
+  for (const sub of subs) {
+    try {
+      const res = await fetch(`https://www.reddit.com/r/${sub}/hot.json?limit=15`);
+      const data = await res.json();
+      if (data.data && data.data.children) {
+        data.data.children.forEach((post, i) => {
+          const d = post.data;
+          if (d.stickied) return;
+          results.push({
+            source: 'reddit',
+            subreddit: sub,
+            title: d.title,
+            score: d.score,
+            comments: d.num_comments,
+            url: `https://reddit.com${d.permalink}`,
+            author: d.author,
+            created: d.created_utc,
+            selftext: (d.selftext || '').substring(0, 200)
+          });
+        });
+      }
+    } catch(e) { console.error(`Reddit fetch error for r/${sub}:`, e); }
+  }
+
+  results.sort((a, b) => b.score - a.score);
+  trendResults = trendResults.filter(t => t.source !== 'reddit').concat(results);
+  document.getElementById('btn-scan-reddit').textContent = 'SCAN REDDIT';
+  renderTrends();
+  toast(`Found ${results.length} Reddit posts`);
+}
+
+async function scanYouTube() {
+  const apiKey = state.settings.ytApiKey;
+  if (!apiKey) {
+    toast('Add YouTube API key in Settings first');
+    openSettings();
+    return;
+  }
+
+  const keywords = document.getElementById('yt-keywords').value.trim();
+  if (!keywords) { toast('Enter search keywords'); return; }
+
+  document.getElementById('btn-scan-youtube').innerHTML = '<span class="loading-spinner" style="width:14px;height:14px;border-width:2px;"></span>';
+
+  const queries = keywords.split(',').map(k => k.trim()).filter(Boolean);
+  const results = [];
+
+  for (const q of queries) {
+    try {
+      const url = `https://www.googleapis.com/youtube/v3/search?part=snippet&q=${encodeURIComponent(q)}&type=video&order=viewCount&maxResults=10&publishedAfter=${getDateDaysAgo(30)}&key=${apiKey}`;
+      const res = await fetch(url);
+      const data = await res.json();
+
+      if (data.items) {
+        // Get video stats
+        const videoIds = data.items.map(i => i.id.videoId).join(',');
+        const statsRes = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=statistics&id=${videoIds}&key=${apiKey}`);
+        const statsData = await statsRes.json();
+        const statsMap = {};
+        if (statsData.items) {
+          statsData.items.forEach(s => { statsMap[s.id] = s.statistics; });
+        }
+
+        data.items.forEach(item => {
+          const stats = statsMap[item.id.videoId] || {};
+          results.push({
+            source: 'youtube',
+            title: item.snippet.title,
+            channel: item.snippet.channelTitle,
+            views: parseInt(stats.viewCount || 0),
+            likes: parseInt(stats.likeCount || 0),
+            comments: parseInt(stats.commentCount || 0),
+            url: `https://youtube.com/watch?v=${item.id.videoId}`,
+            thumbnail: item.snippet.thumbnails?.medium?.url || '',
+            published: item.snippet.publishedAt,
+            description: (item.snippet.description || '').substring(0, 200)
+          });
+        });
+      }
+    } catch(e) { console.error('YouTube fetch error:', e); }
+  }
+
+  // Deduplicate by URL
+  const seen = new Set();
+  const unique = results.filter(r => {
+    if (seen.has(r.url)) return false;
+    seen.add(r.url);
+    return true;
+  });
+
+  unique.sort((a, b) => b.views - a.views);
+  trendResults = trendResults.filter(t => t.source !== 'youtube').concat(unique);
+  document.getElementById('btn-scan-youtube').textContent = 'SCAN YOUTUBE';
+  renderTrends();
+  toast(`Found ${unique.length} YouTube videos`);
+}
+
+function scanAll() {
+  scanReddit();
+  if (state.settings.ytApiKey) scanYouTube();
+}
+
+function getDateDaysAgo(days) {
+  const d = new Date();
+  d.setDate(d.getDate() - days);
+  return d.toISOString();
+}
+
+function formatNumber(n) {
+  if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
+  if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
+  return String(n);
+}
+
+function renderTrends() {
+  const container = document.getElementById('trend-results');
+  if (!trendResults.length) {
+    container.innerHTML = '<div class="empty-state"><div class="empty-state-icon">▲</div><div class="empty-state-text">No results yet. Hit SCAN ALL.</div></div>';
+    return;
+  }
+
+  // Sort: YouTube by views, Reddit by score
+  const sorted = [...trendResults].sort((a, b) => {
+    const scoreA = a.source === 'youtube' ? a.views : a.score * 10;
+    const scoreB = b.source === 'youtube' ? b.views : b.score * 10;
+    return scoreB - scoreA;
+  });
+
+  container.innerHTML = sorted.slice(0, 40).map((item, i) => {
+    const isSaved = state.savedTrends.some(s => s.url === item.url);
+    if (item.source === 'youtube') {
+      return `
+        <div class="trend-item">
+          <div class="trend-rank">${i + 1}</div>
+          <div class="trend-content">
+            <div class="trend-title"><a href="${item.url}" target="_blank">${escapeHtml(item.title)}</a></div>
+            <div class="trend-meta">
+              <span class="trend-source source-youtube">YOUTUBE</span>
+              <span>👁 ${formatNumber(item.views)}</span>
+              <span>♥ ${formatNumber(item.likes)}</span>
+              <span>💬 ${formatNumber(item.comments)}</span>
+              <span>📺 ${escapeHtml(item.channel)}</span>
+            </div>
+          </div>
+          <div class="trend-actions">
+            <button class="trend-action-btn ${isSaved ? 'saved' : ''}" onclick="saveTrend(${i})">
+              ${isSaved ? '✓ SAVED' : '+ SAVE'}
+            </button>
+            <button class="trend-action-btn" onclick="useAsInspiration(${i})">USE AS INSPO</button>
+          </div>
+        </div>
+      `;
+    } else {
+      return `
+        <div class="trend-item">
+          <div class="trend-rank">${i + 1}</div>
+          <div class="trend-content">
+            <div class="trend-title"><a href="${item.url}" target="_blank">${escapeHtml(item.title)}</a></div>
+            <div class="trend-meta">
+              <span class="trend-source source-reddit">r/${item.subreddit}</span>
+              <span>⬆ ${formatNumber(item.score)}</span>
+              <span>💬 ${formatNumber(item.comments)}</span>
+              <span>by u/${item.author}</span>
+            </div>
+            ${item.selftext ? `<div style="font-size:12px;color:var(--text-muted);margin-top:6px;line-height:1.4;">${escapeHtml(item.selftext)}...</div>` : ''}
+          </div>
+          <div class="trend-actions">
+            <button class="trend-action-btn ${isSaved ? 'saved' : ''}" onclick="saveTrend(${i})">
+              ${isSaved ? '✓ SAVED' : '+ SAVE'}
+            </button>
+            <button class="trend-action-btn" onclick="useAsInspiration(${i})">USE AS INSPO</button>
+          </div>
+        </div>
+      `;
+    }
+  }).join('');
+
+  // Update dashboard trends
+  renderDashboardTrends(sorted.slice(0, 5));
+}
+
+function renderDashboardTrends(items) {
+  const container = document.getElementById('dashboard-trends');
+  document.getElementById('trend-status').textContent = `${trendResults.length} FOUND`;
+  document.getElementById('trend-status').classList.remove('loading-pulse');
+
+  if (!items || !items.length) {
+    container.innerHTML = '<div class="empty-state"><div class="empty-state-text">Scan trends to see what\'s hot</div></div>';
+    return;
+  }
+
+  container.innerHTML = items.map((item, i) => {
+    const meta = item.source === 'youtube'
+      ? `<span>👁 ${formatNumber(item.views)}</span><span>📺 ${escapeHtml(item.channel || '')}</span>`
+      : `<span>⬆ ${formatNumber(item.score)}</span><span>💬 ${item.comments}</span>`;
+    return `
+      <div class="trend-item" style="margin-bottom:6px;">
+        <div class="trend-rank" style="font-size:18px;">${i + 1}</div>
+        <div class="trend-content">
+          <div class="trend-title"><a href="${item.url}" target="_blank">${escapeHtml(item.title)}</a></div>
+          <div class="trend-meta">
+            <span class="trend-source ${item.source === 'youtube' ? 'source-youtube' : 'source-reddit'}">${item.source === 'youtube' ? 'YT' : 'r/' + item.subreddit}</span>
+            ${meta}
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function saveTrend(index) {
+  const sorted = [...trendResults].sort((a, b) => {
+    const scoreA = a.source === 'youtube' ? a.views : a.score * 10;
+    const scoreB = b.source === 'youtube' ? b.views : b.score * 10;
+    return scoreB - scoreA;
+  });
+  const item = sorted[index];
+  if (!item) return;
+
+  const exists = state.savedTrends.findIndex(s => s.url === item.url);
+  if (exists >= 0) {
+    state.savedTrends.splice(exists, 1);
+    toast('Removed from saved');
+  } else {
+    state.savedTrends.push({ ...item, savedAt: new Date().toISOString() });
+    toast('Saved to idea bank');
+    // Also add to ideas
+    state.ideas.push({
+      id: Date.now(),
+      text: item.title,
+      source: item.url,
+      status: 'fresh',
+      created: new Date().toISOString()
+    });
+  }
+  saveState();
+  renderTrends();
+}
+
+function useAsInspiration(index) {
+  const sorted = [...trendResults].sort((a, b) => {
+    const scoreA = a.source === 'youtube' ? a.views : a.score * 10;
+    const scoreB = b.source === 'youtube' ? b.views : b.score * 10;
+    return scoreB - scoreA;
+  });
+  const item = sorted[index];
+  if (!item) return;
+
+  // Pre-fill the content generator
+  document.getElementById('gen-topic').value = item.title;
+  switchPanel('generator');
+  toast('Topic loaded — customize and generate!');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// CONTENT METADATA GENERATOR
+// ═══════════════════════════════════════════════════════════════
+function generateMetadata() {
+  const topic = document.getElementById('gen-topic').value.trim();
+  if (!topic) { toast('Enter a video topic first'); return; }
+
+  const type = document.getElementById('gen-type').value;
+  const audience = document.getElementById('gen-audience').value;
+  const location = document.getElementById('gen-location').value.trim() || state.settings.location || '';
+  const points = document.getElementById('gen-points').value.trim();
+  const brand = state.settings.brand || 'Your Name';
+  const website = state.settings.website || '';
+  const specialty = state.settings.specialty || '';
+
+  // Generate SEO keywords
+  const keywords = generateKeywords(topic, type, audience, location);
+  const hashtags = generateHashtags(topic, type, audience);
+  const qaFormat = generateQA(topic, type, audience);
+
+  const output = document.getElementById('gen-output');
+
+  const platforms = [
+    {
+      name: 'YouTube',
+      icon: '▶',
+      iconBg: 'var(--youtube-red)',
+      color: 'var(--youtube-red)',
+      generate: () => generateYouTubeMeta(topic, type, audience, location, keywords, brand, website, points, specialty)
+    },
+    {
+      name: 'Instagram Reels',
+      icon: '◎',
+      iconBg: 'var(--instagram-purple)',
+      color: 'var(--instagram-purple)',
+      generate: () => generateInstagramMeta(topic, type, audience, location, hashtags, brand, points, specialty)
+    },
+    {
+      name: 'TikTok',
+      icon: '♪',
+      iconBg: 'var(--tiktok-pink)',
+      color: 'var(--tiktok-pink)',
+      generate: () => generateTikTokMeta(topic, type, audience, hashtags, brand, specialty)
+    },
+    {
+      name: 'Facebook',
+      icon: 'f',
+      iconBg: 'var(--facebook-blue)',
+      color: 'var(--facebook-blue)',
+      generate: () => generateFacebookMeta(topic, type, audience, location, brand, website, points, specialty)
+    },
+    {
+      name: 'LinkedIn',
+      icon: 'in',
+      iconBg: 'var(--linkedin-blue)',
+      color: 'var(--linkedin-blue)',
+      generate: () => generateLinkedInMeta(topic, type, audience, location, brand, website, points, specialty)
+    },
+    {
+      name: 'X / Twitter',
+      icon: '𝕏',
+      iconBg: 'var(--twitter-blue)',
+      color: 'var(--twitter-blue)',
+      generate: () => generateXMeta(topic, type, audience, hashtags, brand, specialty)
+    },
+    {
+      name: 'Google Business Profile',
+      icon: 'G',
+      iconBg: 'var(--gbp-green)',
+      color: 'var(--gbp-green)',
+      generate: () => generateGBPMeta(topic, type, audience, location, brand, website, specialty)
+    }
+  ];
+
+  output.innerHTML = platforms.map(p => {
+    const meta = p.generate();
+    return `
+      <div class="platform-output">
+        <div class="platform-output-header">
+          <div class="platform-icon" style="background:${p.iconBg};color:#fff;">${p.icon}</div>
+          <div class="platform-name" style="color:${p.color};">${p.name}</div>
+          <button class="platform-copy-btn" onclick="copyPlatformOutput(this)">COPY ALL</button>
+        </div>
+        ${meta.map(field => `
+          <div class="output-field">
+            <div class="output-label">${field.label}</div>
+            ${field.type === 'tags'
+              ? `<div class="output-tags">${field.value.map(t => `<span class="output-tag">${t}</span>`).join('')}</div>`
+              : `<div class="output-text">${escapeHtml(field.value)}</div>`
+            }
+          </div>
+        `).join('')}
+      </div>
+    `;
+  }).join('');
+
+  // Generate hooks
+  generateHooks(topic, type, audience, location);
+}
+
+function generateKeywords(topic, type, audience, location) {
+  const base = topic.toLowerCase().replace(/[^a-z0-9\s]/g, '').split(/\s+/).filter(w => w.length > 3);
+  const typeKw = {
+    tips: ['tips', 'how to', 'guide', 'advice', 'mistakes to avoid'],
+    market: ['market update', 'market trends', 'housing market', 'forecast', 'predictions'],
+    myth: ['myths', 'truth about', 'debunked', 'what they dont tell you', 'lies'],
+    story: ['story', 'experience', 'journey', 'lesson learned', 'real story'],
+    qa: ['questions', 'answers', 'FAQ', 'what to know', 'explained'],
+    review: ['review', 'walkthrough', 'tour', 'look inside', 'showing'],
+    news: ['breaking', 'news', 'update', 'just announced', 'alert'],
+    controversial: ['truth', 'unpopular opinion', 'hot take', 'nobody talks about', 'exposed']
+  };
+  const audienceKw = {
+    buyers: ['home buyer', 'buying a home', 'house hunting'],
+    sellers: ['home seller', 'selling your home', 'listing your home'],
+    investors: ['real estate investing', 'rental property', 'ROI', 'cash flow'],
+    agents: ['real estate agent', 'realtor tips', 'listing agent'],
+    firsttime: ['first time home buyer', 'first home', 'beginner'],
+    luxury: ['luxury real estate', 'million dollar home', 'luxury listing'],
+    general: ['real estate', 'housing', 'property']
+  };
+  const locKw = location ? [location.toLowerCase(), location.split(',')[0].toLowerCase()] : [];
+  const year = new Date().getFullYear();
+
+  return [...new Set([
+    ...base,
+    ...(typeKw[type] || []),
+    ...(audienceKw[audience] || []),
+    ...locKw,
+    'real estate',
+    'real estate ' + year,
+    topic.toLowerCase()
+  ])];
+}
+
+function generateHashtags(topic, type, audience) {
+  const base = ['#realestate', '#realtor', '#homesforsale', '#realestatetips', '#realestate' + new Date().getFullYear()];
+  const typeHash = {
+    tips: ['#homebuying tips', '#realestatetips', '#propertytips', '#housingadvice'],
+    market: ['#housingmarket', '#marketupdate', '#realestatemarketupdate', '#housingtrends'],
+    myth: ['#realestate myths', '#truthaboutrealestate', '#mythbusting'],
+    story: ['#realestatestory', '#realtorstory', '#homeownership'],
+    qa: ['#realestateQA', '#askamrealtor', '#homebuyerquestions'],
+    review: ['#hometour', '#propertytour', '#househunting', '#dreamhome'],
+    news: ['#realestatenews', '#housingnews', '#breakingnews'],
+    controversial: ['#hottake', '#realestatetruth', '#unpopularopinion']
+  };
+  const audienceHash = {
+    buyers: ['#homebuyer', '#firsttimehomebuyer', '#househunting', '#buyingahome'],
+    sellers: ['#homeseller', '#sellingyourhome', '#listingagent'],
+    investors: ['#realestateinvesting', '#investinginrealestate', '#passiveincome', '#rentalproperty'],
+    agents: ['#realtorlife', '#realestateagent', '#realtortips'],
+    firsttime: ['#firsttimehomebuyer', '#ftb', '#firsthome', '#homebuyingtips'],
+    luxury: ['#luxuryrealestate', '#luxuryhomes', '#milliondollarlisting'],
+    general: ['#home', '#property', '#housing']
+  };
+
+  return [...new Set([...base, ...(typeHash[type] || []), ...(audienceHash[audience] || [])])].slice(0, 30);
+}
+
+function generateQA(topic, type, audience) {
+  const templates = [
+    `What should I know about ${topic.toLowerCase()}?`,
+    `How does ${topic.toLowerCase()} affect home buyers?`,
+    `What are the best tips for ${topic.toLowerCase()}?`,
+    `Is ${topic.toLowerCase()} something I should worry about?`,
+    `What do experts say about ${topic.toLowerCase()}?`
+  ];
+  return templates;
+}
+
+function generateYouTubeMeta(topic, type, audience, location, keywords, brand, website, points, specialty) {
+  const locTag = location ? ` | ${location}` : '';
+  const year = new Date().getFullYear();
+  const specialtyLine = specialty ? `\n${specialty}` : '';
+  const titles = [
+    `${topic} (${year})`,
+    `${topic}${locTag} — What You NEED to Know`,
+    `${topic} | ${brand}`
+  ];
+  const description = `${topic}${locTag}
+
+In this video, I break down everything you need to know about ${topic.toLowerCase()}. Whether you're a ${audience === 'buyers' ? 'home buyer' : audience === 'sellers' ? 'home seller' : 'real estate enthusiast'}, this is must-watch content.
+
+${points ? '📋 KEY POINTS:\n' + points.split('\n').map(p => '• ' + p.trim()).join('\n') + '\n' : ''}
+🔑 TIMESTAMPS:
+0:00 - Introduction
+0:30 - The Big Picture
+2:00 - Key Details
+4:00 - What This Means for You
+5:30 - Action Steps
+
+👤 ABOUT ME:
+${brand}${specialty ? ' — ' + specialty : ''}${location ? '\nServing ' + location : ''}
+${website ? '\n🌐 ' + website : ''}
+
+📱 FOLLOW ME:
+Instagram: @${brand.toLowerCase().replace(/[^a-z0-9]/g, '')}
+TikTok: @${brand.toLowerCase().replace(/[^a-z0-9]/g, '')}
+
+#realestate #${audience} #realestate${year}${location ? ' #' + location.replace(/[^a-zA-Z0-9]/g, '') : ''}
+
+This video is for informational purposes. Always consult with a licensed real estate professional for specific advice.`;
+
+  // Naturally weave specialty into AEO only when selling-related content
+  const sellerContext = (specialty && (audience === 'sellers' || type === 'tips' || type === 'market'))
+    ? `\n\nQ: What makes ${brand} different?\nA: As a ${specialty.toLowerCase()}, I focus exclusively on getting sellers the best outcome — that singular focus means everything I do is built around your success as a seller.`
+    : '';
+
+  return [
+    { label: 'Title Options', value: titles.join('\n') },
+    { label: 'Description', value: description },
+    { label: 'Tags', type: 'tags', value: keywords.slice(0, 15) },
+    { label: 'AEO Q&A (add to description for AI search)', value: `FAQ:\nQ: ${topic}?\nA: In this video I cover ${topic.toLowerCase()} and give you actionable advice you can use today.\n\nQ: Who should watch this?\nA: Anyone interested in ${audience === 'general' ? 'real estate' : audience} in ${location || 'the current market'}.${sellerContext}` }
+  ];
+}
+
+function generateInstagramMeta(topic, type, audience, location, hashtags, brand, points, specialty) {
+  // Naturally weave specialty into bio line only when seller-relevant
+  const bioLine = (specialty && (audience === 'sellers' || audience === 'general'))
+    ? `${brand} | ${specialty}`
+    : brand;
+
+  const caption = `${getHookEmoji(type)} ${topic}
+
+${getEngagementPrompt(type, audience)}
+
+${points ? points.split('\n').slice(0, 5).map((p, i) => `${i + 1}️⃣ ${p.trim()}`).join('\n') + '\n\n' : ''}Follow for daily real estate insights ➜ @${brand.toLowerCase().replace(/[^a-z0-9]/g, '')}
+
+💬 Drop a comment if you have questions!
+📌 Save this for later
+
+${hashtags.slice(0, 30).join(' ')}`;
+
+  return [
+    { label: 'Caption', value: caption },
+    { label: 'Hashtags', type: 'tags', value: hashtags.slice(0, 30) },
+    { label: 'First Comment (engagement boost)', value: `What's your biggest question about ${topic.toLowerCase()}? Drop it below 👇` },
+    { label: 'Alt Text (accessibility + SEO)', value: `${bioLine} discusses ${topic.toLowerCase()} — real estate tips and advice` }
+  ];
+}
+
+function generateTikTokMeta(topic, type, audience, hashtags, brand, specialty) {
+  const caption = `${topic} ${hashtags.slice(0, 5).join(' ')} #fyp #foryou #viral`;
+  return [
+    { label: 'Caption (keep it short for TikTok)', value: caption },
+    { label: 'Hashtags', type: 'tags', value: [...hashtags.slice(0, 8), '#fyp', '#foryou', '#viral', '#realestatetok'] },
+    { label: 'Hook Text (on-screen text)', value: `"${topic}" — WATCH THIS 👆` },
+    { label: 'Comment Prompt', value: `What would you add? Comment below 👇` }
+  ];
+}
+
+function generateFacebookMeta(topic, type, audience, location, brand, website, points, specialty) {
+  // Only mention specialty naturally when audience is sellers
+  const signoff = (specialty && audience === 'sellers')
+    ? `— ${brand}, ${specialty}`
+    : `— ${brand}`;
+
+  const post = `${topic}${location ? ' — ' + location : ''}
+
+${getEngagementPrompt(type, audience)}
+
+${points ? points.split('\n').map(p => '✅ ' + p.trim()).join('\n') + '\n' : ''}
+If you found this helpful, share it with someone who needs to see this!
+
+${signoff}
+${website ? '🔗 ' + website : ''}
+
+#realestate${location ? ' #' + location.replace(/[^a-zA-Z0-9]/g, '') : ''} #homebuying #homeselling`;
+
+  return [
+    { label: 'Post Text', value: post },
+    { label: 'Engagement Comment', value: `Have questions about ${topic.toLowerCase()}? Drop them in the comments — I answer every single one! 💬` }
+  ];
+}
+
+function generateLinkedInMeta(topic, type, audience, location, brand, website, points, specialty) {
+  // LinkedIn is where the specialty lands most naturally — professional context
+  const specialtyLine = (specialty && (audience === 'sellers' || audience === 'agents' || audience === 'general'))
+    ? `\n\nAs a ${specialty.toLowerCase()}, this is the kind of insight I share with my clients every day.`
+    : '';
+
+  const post = `${topic}
+
+${getLinkedInOpener(type, audience)}
+
+${points ? 'Key takeaways:\n' + points.split('\n').map(p => '→ ' + p.trim()).join('\n') + '\n' : ''}
+The real estate market doesn't wait for anyone. Stay informed, stay ahead.${specialtyLine}
+
+${website ? website : ''}
+
+#RealEstate #${audience === 'investors' ? 'Investing' : 'Housing'} #MarketInsights${location ? ' #' + location.replace(/[^a-zA-Z0-9]/g, '') : ''}`;
+
+  return [
+    { label: 'Post Text', value: post },
+    { label: 'Pro Tip', value: 'Post between 8-10 AM on Tue/Wed/Thu for max LinkedIn reach. Tag relevant connections.' }
+  ];
+}
+
+function generateXMeta(topic, type, audience, hashtags, brand, specialty) {
+  const tweet = `${topic}\n\nHere's what most people miss 🧵👇`;
+  // Naturally drop specialty in thread only when it fits the conversation
+  const sellerThread = (specialty && audience === 'sellers')
+    ? `3/ As a ${specialty.toLowerCase()}, I see this play out daily. It directly impacts your next move.`
+    : `3/ If you're a ${audience === 'buyers' ? 'buyer' : audience === 'sellers' ? 'seller' : 'real estate investor'}, this directly impacts your next move.`;
+  const thread = [
+    `1/ ${topic} — Let me break this down for you.`,
+    `2/ The #1 thing you need to understand: the market rewards those who move with information, not emotion.`,
+    sellerThread,
+    `4/ Follow me for daily real estate insights. I post what others won't. ${hashtags.slice(0, 3).join(' ')}`
+  ];
+
+  return [
+    { label: 'Tweet', value: tweet },
+    { label: 'Thread', value: thread.join('\n\n') },
+    { label: 'Hashtags', type: 'tags', value: hashtags.slice(0, 5) }
+  ];
+}
+
+function generateGBPMeta(topic, type, audience, location, brand, website, specialty) {
+  const specialtyTag = (specialty && audience === 'sellers') ? `\n\n${brand} — ${specialty}` : '';
+  return [
+    { label: 'Post Text', value: `📍 ${location || 'Local'} Real Estate Update\n\n${topic}\n\nContact us to learn more about what this means for your home's value.${specialtyTag}\n\n${website || ''}` },
+    { label: 'CTA Button', value: 'LEARN_MORE' },
+    { label: 'Post Type', value: 'UPDATE (or use OFFER/EVENT if applicable)' }
+  ];
+}
+
+function getHookEmoji(type) {
+  const map = { tips: '🔑', market: '📊', myth: '🚫', story: '📖', qa: '❓', review: '🏡', news: '🚨', controversial: '🔥' };
+  return map[type] || '💡';
+}
+
+function getEngagementPrompt(type, audience) {
+  const prompts = {
+    tips: `Here's what every ${audience === 'buyers' ? 'home buyer' : 'home seller'} needs to know right now.`,
+    market: 'The market is shifting. Here\'s the data you need to see.',
+    myth: 'Stop believing this. Let me set the record straight.',
+    story: 'True story — and there\'s a lesson in here for everyone.',
+    qa: 'I get asked this all the time. Here\'s the real answer.',
+    review: 'Take a look at this — and pay attention to the details.',
+    news: 'This just happened and it affects everyone in real estate.',
+    controversial: 'Unpopular opinion? Maybe. But someone needs to say it.'
+  };
+  return prompts[type] || 'Here\'s what you need to know.';
+}
+
+function getLinkedInOpener(type, audience) {
+  const openers = {
+    tips: 'I\'ve been in real estate long enough to know what separates success from struggle. Here are the lessons I wish I\'d learned sooner.',
+    market: 'The numbers don\'t lie. Here\'s what the latest data is telling us about where the market is headed.',
+    myth: 'This misconception costs people thousands. Let\'s set the record straight.',
+    story: 'A recent experience reminded me why I do what I do in real estate.',
+    qa: 'This question comes up in almost every conversation I have with clients.',
+    review: 'Walked this property recently and noticed some things worth sharing.',
+    news: 'Breaking development in the real estate space. Here\'s my take.',
+    controversial: 'I know this might ruffle some feathers, but it needs to be said.'
+  };
+  return openers[type] || 'Here\'s an insight from the front lines of real estate.';
+}
+
+function generateHooks(topic, type, audience, location) {
+  const container = document.getElementById('hooks-output');
+  const hooks = [
+    {
+      type: 'PATTERN INTERRUPT',
+      text: `"Stop scrolling if you're ${audience === 'buyers' ? 'thinking about buying a home' : 'trying to sell your home'}. I need to tell you something about ${topic.toLowerCase()} that nobody is talking about."`
+    },
+    {
+      type: 'QUESTION HOOK',
+      text: `"Did you know that ${topic.toLowerCase()}? Most people don't, and it's costing them${audience === 'investors' ? ' serious money' : ' thousands of dollars'}."`
+    },
+    {
+      type: 'AUTHORITY HOOK',
+      text: `"After ${Math.floor(Math.random() * 10 + 15)} years in real estate${location ? ' here in ' + location : ''}, I can tell you the #1 thing about ${topic.toLowerCase()} that most ${audience === 'agents' ? 'agents' : 'people'} get completely wrong."`
+    },
+    {
+      type: 'CONTROVERSY HOOK',
+      text: `"I'm about to say something that might upset some people, but ${topic.toLowerCase()} — here's the truth nobody wants to hear."`
+    },
+    {
+      type: 'STORY HOOK',
+      text: `"I just had a client come to me about ${topic.toLowerCase()}, and what happened next is something every ${audience === 'buyers' ? 'buyer' : audience === 'sellers' ? 'seller' : 'person'} needs to hear."`
+    },
+    {
+      type: 'URGENCY HOOK',
+      text: `"If you're in the ${location || 'real estate'} market right now, you have about 30 seconds to understand ${topic.toLowerCase()} before it's too late."`
+    }
+  ];
+
+  container.innerHTML = hooks.map(h => `
+    <div class="hook-card">
+      <div class="hook-type">${h.type}</div>
+      <div class="hook-text">${h.text}</div>
+      <button class="trend-action-btn" onclick="copyText(this, \`${h.text.replace(/`/g, '\\`')}\`)" style="margin-top:8px;">COPY HOOK</button>
+    </div>
+  `).join('');
+}
+
+function copyPlatformOutput(btn) {
+  const container = btn.closest('.platform-output');
+  const texts = Array.from(container.querySelectorAll('.output-text, .output-tag')).map(el => el.textContent);
+  const labels = Array.from(container.querySelectorAll('.output-label')).map(el => el.textContent);
+  let combined = '';
+  labels.forEach((label, i) => {
+    combined += `${label}:\n${texts[i] || ''}\n\n`;
+  });
+  navigator.clipboard.writeText(combined).then(() => {
+    btn.textContent = '✓ COPIED';
+    btn.classList.add('copied');
+    setTimeout(() => { btn.textContent = 'COPY ALL'; btn.classList.remove('copied'); }, 2000);
+  });
+}
+
+function copyText(btn, text) {
+  navigator.clipboard.writeText(text).then(() => {
+    btn.textContent = '✓ COPIED';
+    btn.classList.add('saved');
+    setTimeout(() => { btn.textContent = 'COPY HOOK'; btn.classList.remove('saved'); }, 2000);
+  });
+}
+
+// ═══════════════════════════════════════════════════════════════
+// CONTENT CALENDAR
+// ═══════════════════════════════════════════════════════════════
+let calendarWeekOffset = 0;
+let editingEventId = null;
+
+function getWeekDates(offset = 0) {
+  const now = new Date();
+  const dayOfWeek = now.getDay();
+  const startOfWeek = new Date(now);
+  startOfWeek.setDate(now.getDate() - dayOfWeek + (offset * 7));
+  startOfWeek.setHours(0, 0, 0, 0);
+  const dates = [];
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(startOfWeek);
+    d.setDate(startOfWeek.getDate() + i);
+    dates.push(d);
+  }
+  return dates;
+}
+
+function renderCalendar() {
+  const dates = getWeekDates(calendarWeekOffset);
+  const grid = document.getElementById('calendar-grid');
+  const today = new Date().toDateString();
+
+  // Week label
+  const startStr = dates[0].toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  const endStr = dates[6].toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  document.getElementById('cal-week-label').textContent = `${startStr} — ${endStr}`;
+
+  const amTime = state.settings.amTime || '06:00';
+  const pmTime = state.settings.pmTime || '16:00';
+
+  // Build grid
+  let html = '<div class="cal-header"></div>';
+  const dayNames = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
+  dates.forEach((d, i) => {
+    const isToday = d.toDateString() === today;
+    const dateStr = d.toLocaleDateString('en-US', { month: 'numeric', day: 'numeric' });
+    html += `<div class="cal-header" style="${isToday ? 'color:var(--gold);' : ''}">${dayNames[i]}<br>${dateStr}</div>`;
+  });
+
+  // AM row
+  html += `<div class="cal-time">${formatTime12(amTime)}</div>`;
+  dates.forEach(d => {
+    const dateKey = d.toISOString().split('T')[0];
+    const events = state.calendarEvents.filter(e => e.date === dateKey && e.slot === 'am');
+    const isToday = d.toDateString() === today;
+    html += `<div class="cal-slot ${isToday ? 'today' : ''}" onclick="openCalendarModal('${dateKey}', 'am')">
+      ${events.map(e => `<div class="cal-event status-${e.status}" onclick="event.stopPropagation();editCalendarEvent('${e.id}')">${escapeHtml(e.title)}</div>`).join('')}
+    </div>`;
+  });
+
+  // PM row
+  html += `<div class="cal-time">${formatTime12(pmTime)}</div>`;
+  dates.forEach(d => {
+    const dateKey = d.toISOString().split('T')[0];
+    const events = state.calendarEvents.filter(e => e.date === dateKey && e.slot === 'pm');
+    const isToday = d.toDateString() === today;
+    html += `<div class="cal-slot ${isToday ? 'today' : ''}" onclick="openCalendarModal('${dateKey}', 'pm')">
+      ${events.map(e => `<div class="cal-event status-${e.status}" onclick="event.stopPropagation();editCalendarEvent('${e.id}')">${escapeHtml(e.title)}</div>`).join('')}
+    </div>`;
+  });
+
+  grid.innerHTML = html;
+}
+
+function formatTime12(time24) {
+  const [h, m] = time24.split(':');
+  const hour = parseInt(h);
+  const ampm = hour >= 12 ? 'PM' : 'AM';
+  const h12 = hour % 12 || 12;
+  return `${h12}:${m} ${ampm}`;
+}
+
+function calendarPrev() { calendarWeekOffset--; renderCalendar(); }
+function calendarNext() { calendarWeekOffset++; renderCalendar(); }
+
+function openCalendarModal(date, slot) {
+  editingEventId = null;
+  document.getElementById('cal-event-title').value = '';
+  document.getElementById('cal-event-date').value = date || new Date().toISOString().split('T')[0];
+  document.getElementById('cal-event-slot').value = slot || 'am';
+  document.getElementById('cal-event-status').value = 'planned';
+  document.getElementById('cal-event-notes').value = '';
+  document.getElementById('btn-delete-event').style.display = 'none';
+  // Reset checkboxes
+  document.querySelectorAll('#cal-event-platforms input[type=checkbox]').forEach(cb => {
+    cb.checked = ['youtube', 'instagram', 'facebook', 'tiktok'].includes(cb.value);
+  });
+  document.getElementById('modal-calendar-event').classList.add('active');
+}
+
+function editCalendarEvent(id) {
+  const event = state.calendarEvents.find(e => e.id === id);
+  if (!event) return;
+  editingEventId = id;
+  document.getElementById('cal-event-title').value = event.title;
+  document.getElementById('cal-event-date').value = event.date;
+  document.getElementById('cal-event-slot').value = event.slot;
+  document.getElementById('cal-event-status').value = event.status;
+  document.getElementById('cal-event-notes').value = event.notes || '';
+  document.getElementById('btn-delete-event').style.display = 'block';
+  // Set platform checkboxes
+  document.querySelectorAll('#cal-event-platforms input[type=checkbox]').forEach(cb => {
+    cb.checked = (event.platforms || []).includes(cb.value);
+  });
+  document.getElementById('modal-calendar-event').classList.add('active');
+}
+
+function saveCalendarEvent() {
+  const title = document.getElementById('cal-event-title').value.trim();
+  if (!title) { toast('Enter a title'); return; }
+
+  const platforms = Array.from(document.querySelectorAll('#cal-event-platforms input:checked')).map(cb => cb.value);
+  const eventData = {
+    id: editingEventId || String(Date.now()),
+    title,
+    date: document.getElementById('cal-event-date').value,
+    slot: document.getElementById('cal-event-slot').value,
+    status: document.getElementById('cal-event-status').value,
+    platforms,
+    notes: document.getElementById('cal-event-notes').value.trim()
+  };
+
+  if (editingEventId) {
+    const idx = state.calendarEvents.findIndex(e => e.id === editingEventId);
+    if (idx >= 0) state.calendarEvents[idx] = eventData;
+  } else {
+    state.calendarEvents.push(eventData);
+  }
+
+  saveState();
+  closeCalendarModal();
+  renderCalendar();
+  toast(editingEventId ? 'Event updated' : 'Content scheduled');
+}
+
+function deleteCalendarEvent() {
+  if (!editingEventId) return;
+  state.calendarEvents = state.calendarEvents.filter(e => e.id !== editingEventId);
+  saveState();
+  closeCalendarModal();
+  renderCalendar();
+  toast('Event deleted');
+}
+
+function closeCalendarModal() {
+  document.getElementById('modal-calendar-event').classList.remove('active');
+  editingEventId = null;
+}
+
+// ═══════════════════════════════════════════════════════════════
+// IDEA BANK
+// ═══════════════════════════════════════════════════════════════
+function addIdea() {
+  const text = prompt('Enter your content idea:');
+  if (!text) return;
+  state.ideas.push({
+    id: Date.now(),
+    text,
+    status: 'fresh',
+    created: new Date().toISOString(),
+    source: 'manual'
+  });
+  saveState();
+  renderIdeas();
+  toast('Idea saved');
+}
+
+function quickAddIdea() {
+  addIdea();
+}
+
+function renderIdeas() {
+  const search = (document.getElementById('idea-search')?.value || '').toLowerCase();
+  const filter = document.getElementById('idea-filter')?.value || 'all';
+  const container = document.getElementById('ideas-list');
+
+  let ideas = [...state.ideas].reverse();
+  if (search) ideas = ideas.filter(i => i.text.toLowerCase().includes(search));
+  if (filter !== 'all') ideas = ideas.filter(i => i.status === filter);
+
+  if (!ideas.length) {
+    container.innerHTML = '<div class="empty-state"><div class="empty-state-text">No ideas yet. Save trends or add manually.</div></div>';
+    return;
+  }
+
+  container.innerHTML = ideas.map(idea => `
+    <div class="idea-item">
+      <div class="idea-status ${idea.status}"></div>
+      <div class="idea-text">${escapeHtml(idea.text)}</div>
+      <div class="idea-date">${new Date(idea.created).toLocaleDateString()}</div>
+      <select onchange="updateIdeaStatus('${idea.id}', this.value)" style="max-width:100px;padding:4px 8px;font-size:11px;">
+        <option value="fresh" ${idea.status === 'fresh' ? 'selected' : ''}>Fresh</option>
+        <option value="scheduled" ${idea.status === 'scheduled' ? 'selected' : ''}>Scheduled</option>
+        <option value="done" ${idea.status === 'done' ? 'selected' : ''}>Done</option>
+      </select>
+      <button class="trend-action-btn" onclick="useIdeaAsInspiration('${idea.id}')">USE</button>
+      <button class="trend-action-btn" onclick="deleteIdea('${idea.id}')" style="color:var(--accent-red);">✕</button>
+    </div>
+  `).join('');
+}
+
+function updateIdeaStatus(id, status) {
+  const idea = state.ideas.find(i => String(i.id) === String(id));
+  if (idea) { idea.status = status; saveState(); }
+}
+
+function useIdeaAsInspiration(id) {
+  const idea = state.ideas.find(i => String(i.id) === String(id));
+  if (!idea) return;
+  document.getElementById('gen-topic').value = idea.text;
+  switchPanel('generator');
+  toast('Topic loaded — generate your metadata!');
+}
+
+function deleteIdea(id) {
+  state.ideas = state.ideas.filter(i => String(i.id) !== String(id));
+  saveState();
+  renderIdeas();
+  toast('Idea removed');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// GHL CSV EXPORT
+// ═══════════════════════════════════════════════════════════════
+let csvData = '';
+
+function generateCSV() {
+  const range = document.getElementById('csv-range').value;
+  const igType = document.getElementById('csv-ig-type').value;
+  const fbType = document.getElementById('csv-fb-type').value;
+  const ytType = document.getElementById('csv-yt-type').value;
+
+  // Determine date range
+  const now = new Date();
+  let endDate = new Date(now);
+  if (range === 'week') { endDate.setDate(now.getDate() + 7); }
+  else if (range === 'next-week') { endDate.setDate(now.getDate() + 14); now.setDate(now.getDate() + 7); }
+  else if (range === '2weeks') { endDate.setDate(now.getDate() + 14); }
+  else if (range === 'month') { endDate.setDate(now.getDate() + 30); }
+
+  const startStr = now.toISOString().split('T')[0];
+  const endStr = endDate.toISOString().split('T')[0];
+
+  // Filter calendar events
+  const events = state.calendarEvents.filter(e => e.date >= startStr && e.date <= endStr);
+
+  if (!events.length) {
+    toast('No content scheduled in this range. Add events to the calendar first.');
+    return;
+  }
+
+  const amTime = state.settings.amTime || '06:00';
+  const pmTime = state.settings.pmTime || '16:00';
+
+  // GHL Advanced CSV headers
+  const headers = [
+    'Post Content', 'Media URL', 'Schedule Date', 'Schedule Time',
+    'Facebook Post Type', 'Instagram Post Type', 'YouTube Video Type',
+    'YouTube Title', 'YouTube Description', 'YouTube Tags',
+    'TikTok', 'LinkedIn', 'Pinterest', 'Google Business Profile',
+    'Tags', 'Category'
+  ];
+
+  const rows = events.map(e => {
+    const time = e.slot === 'am' ? amTime : pmTime;
+    const dateFormatted = e.date; // YYYY-MM-DD
+    return [
+      `"${e.title.replace(/"/g, '""')}"`, // Post Content
+      '', // Media URL (user adds)
+      dateFormatted, // Schedule Date
+      time, // Schedule Time
+      e.platforms?.includes('facebook') ? fbType : '', // FB Post Type
+      e.platforms?.includes('instagram') ? igType : '', // IG Post Type
+      e.platforms?.includes('youtube') ? ytType : '', // YT Video Type
+      `"${e.title.replace(/"/g, '""')}"`, // YT Title
+      `"${(e.notes || '').replace(/"/g, '""')}"`, // YT Description
+      '"real estate, ' + (state.settings.location || '') + '"', // YT Tags
+      e.platforms?.includes('tiktok') ? 'Yes' : '', // TikTok
+      e.platforms?.includes('linkedin') ? 'Yes' : '', // LinkedIn
+      '', // Pinterest
+      e.platforms?.includes('gbp') ? 'Yes' : '', // GBP
+      '"real estate"', // Tags
+      '"Content"' // Category
+    ].join(',');
+  });
+
+  csvData = headers.join(',') + '\n' + rows.join('\n');
+  document.getElementById('csv-content').textContent = csvData;
+  document.getElementById('csv-preview').style.display = 'block';
+  toast(`CSV generated with ${rows.length} posts`);
+}
+
+function downloadCSV() {
+  if (!csvData) { toast('Generate CSV first'); return; }
+  const blob = new Blob([csvData], { type: 'text/csv' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `ghl-content-${new Date().toISOString().split('T')[0]}.csv`;
+  a.click();
+  URL.revokeObjectURL(url);
+  toast('CSV downloaded');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// X / TWITTER COMPOSER
+// ═══════════════════════════════════════════════════════════════
+function updateXCharCount() {
+  const text = document.getElementById('x-post-text').value;
+  document.getElementById('x-char-count').textContent = `${text.length} / 280`;
+  document.getElementById('x-char-count').style.color = text.length > 250 ? 'var(--accent-red)' : 'var(--gold)';
+}
+
+function addThreadItem() {
+  const container = document.getElementById('x-thread-items');
+  const idx = container.children.length + 2;
+  const div = document.createElement('div');
+  div.className = 'form-group';
+  div.innerHTML = `<label>Tweet ${idx} <button class="trend-action-btn" onclick="this.closest('.form-group').remove()" style="float:right;color:var(--accent-red);">REMOVE</button></label>
+    <textarea class="x-thread-tweet" maxlength="280" placeholder="Thread tweet ${idx}..." style="min-height:60px;"></textarea>`;
+  container.appendChild(div);
+}
+
+function copyXPost() {
+  const main = document.getElementById('x-post-text').value;
+  const hashtags = document.getElementById('x-hashtags').value;
+  const threads = Array.from(document.querySelectorAll('.x-thread-tweet')).map(t => t.value).filter(Boolean);
+
+  let full = main;
+  if (hashtags) full += '\n\n' + hashtags;
+  if (threads.length) {
+    full += '\n\n--- THREAD ---\n';
+    threads.forEach((t, i) => { full += `\n${i + 2}/ ${t}\n`; });
+  }
+
+  navigator.clipboard.writeText(full).then(() => toast('Copied to clipboard'));
+}
+
+function saveXDraft() {
+  const text = document.getElementById('x-post-text').value.trim();
+  if (!text) { toast('Write something first'); return; }
+
+  state.xDrafts.push({
+    id: Date.now(),
+    text,
+    hashtags: document.getElementById('x-hashtags').value,
+    schedule: document.getElementById('x-schedule').value,
+    threads: Array.from(document.querySelectorAll('.x-thread-tweet')).map(t => t.value).filter(Boolean),
+    created: new Date().toISOString()
+  });
+  saveState();
+  renderXDrafts();
+  toast('Draft saved');
+}
+
+function renderXDrafts() {
+  const container = document.getElementById('x-drafts');
+  if (!state.xDrafts.length) {
+    container.innerHTML = '<div class="empty-state"><div class="empty-state-text">No drafts yet</div></div>';
+    return;
+  }
+
+  container.innerHTML = state.xDrafts.reverse().map(d => `
+    <div class="idea-item">
+      <div class="idea-text">${escapeHtml(d.text.substring(0, 100))}${d.text.length > 100 ? '...' : ''}</div>
+      <div class="idea-date">${new Date(d.created).toLocaleDateString()}</div>
+      <button class="trend-action-btn" onclick="loadXDraft('${d.id}')">LOAD</button>
+      <button class="trend-action-btn" onclick="deleteXDraft('${d.id}')" style="color:var(--accent-red);">✕</button>
+    </div>
+  `).join('');
+}
+
+function loadXDraft(id) {
+  const draft = state.xDrafts.find(d => String(d.id) === String(id));
+  if (!draft) return;
+  document.getElementById('x-post-text').value = draft.text;
+  document.getElementById('x-hashtags').value = draft.hashtags || '';
+  document.getElementById('x-schedule').value = draft.schedule || '';
+  updateXCharCount();
+  toast('Draft loaded');
+}
+
+function deleteXDraft(id) {
+  state.xDrafts = state.xDrafts.filter(d => String(d.id) !== String(id));
+  saveState();
+  renderXDrafts();
+  toast('Draft deleted');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// DASHBOARD
+// ═══════════════════════════════════════════════════════════════
+function refreshDashboard() {
+  // Stats
+  document.getElementById('stat-ideas').textContent = state.ideas.length;
+  document.getElementById('stat-scheduled').textContent = state.calendarEvents.filter(e => e.status !== 'posted').length;
+
+  // Posted this week
+  const now = new Date();
+  const weekStart = new Date(now);
+  weekStart.setDate(now.getDate() - now.getDay());
+  const weekStartStr = weekStart.toISOString().split('T')[0];
+  document.getElementById('stat-posted').textContent = state.calendarEvents.filter(e => e.status === 'posted' && e.date >= weekStartStr).length;
+
+  // Streak calculation
+  let streak = 0;
+  const today = new Date();
+  for (let i = 0; i < 365; i++) {
+    const d = new Date(today);
+    d.setDate(today.getDate() - i);
+    const dateStr = d.toISOString().split('T')[0];
+    const hasPost = state.calendarEvents.some(e => e.date === dateStr && e.status === 'posted');
+    if (hasPost) streak++;
+    else if (i > 0) break;
+  }
+  document.getElementById('stat-streak').textContent = streak;
+
+  // Next drops
+  const upcoming = state.calendarEvents
+    .filter(e => e.date >= new Date().toISOString().split('T')[0] && e.status !== 'posted')
+    .sort((a, b) => a.date.localeCompare(b.date) || (a.slot === 'am' ? -1 : 1))
+    .slice(0, 5);
+
+  const dropsContainer = document.getElementById('next-drops');
+  if (upcoming.length) {
+    dropsContainer.innerHTML = upcoming.map(e => {
+      const time = e.slot === 'am' ? formatTime12(state.settings.amTime || '06:00') : formatTime12(state.settings.pmTime || '16:00');
+      return `<div class="idea-item">
+        <div class="idea-status ${e.status === 'planned' ? 'fresh' : e.status === 'filmed' ? 'scheduled' : 'done'}"></div>
+        <div class="idea-text">${escapeHtml(e.title)}</div>
+        <div class="idea-date">${e.date} @ ${time}</div>
+        <span style="font-family:'Rajdhani';font-size:11px;padding:2px 8px;border-radius:4px;background:rgba(${e.status === 'planned' ? '59,130,246' : e.status === 'filmed' ? '245,158,11' : '139,92,246'},0.15);color:var(--accent-${e.status === 'planned' ? 'blue' : e.status === 'filmed' ? 'orange' : 'purple'});">${e.status.toUpperCase()}</span>
+      </div>`;
+    }).join('');
+  } else {
+    dropsContainer.innerHTML = '<div class="empty-state"><div class="empty-state-text">No upcoming content. Time to plan!</div></div>';
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// DATA IMPORT / EXPORT
+// ═══════════════════════════════════════════════════════════════
+function exportAllData() {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `content-command-center-backup-${new Date().toISOString().split('T')[0]}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+  toast('Data exported');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// UTILITIES
+// ═══════════════════════════════════════════════════════════════
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+// ═══════════════════════════════════════════════════════════════
+// INITIALIZATION
+// ═══════════════════════════════════════════════════════════════
+refreshDashboard();
+renderCalendar();
+
+// Auto-scan Reddit on first load if no trends cached
+if (!trendResults.length) {
+  setTimeout(() => {
+    scanReddit();
+  }, 1000);
+}
+</script>
+</body>
+</html>
